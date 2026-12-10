@@ -1,22 +1,20 @@
 {
-  "today": "2026-12-06",
+  "today": "2026-12-10",
   "events": [
-    {"date_label": "Dec 6", "title": "Swati & Kush's anniversary"},
-    {"date_label": "Dec 8", "title": "Swati's birthday"},
-    {"date_label": "Dec 10", "title": "Nelly's birthday (MIC)"},
-    {"date_label": "Dec 12", "title": "Ashwanth's birthday"},
-    {"date_label": "Dec 15", "title": "Kaju's birthday"},
-    {"date_label": "Dec 17", "title": "Kaju's bar-niversary"},
-    {"date_label": "Dec 18", "title": "Kaju & Aj's anniversary"},
-    {"date_label": "Dec 23", "title": "Karu & Kajal's birthday"},
     {"date_label": "Dec 27", "title": "Pay rent"}
   ],
   "birthdays": [
-    {"date_label": "Dec 5", "name": "Tanya", "past": true},
-    {"date_label": "Dec 8", "name": "Swati", "past": false},
-    {"date_label": "Dec 10", "name": "Nelly", "past": false},
-    {"date_label": "Dec 12", "name": "Ashwanth", "past": false},
-    {"date_label": "Dec 15", "name": "Kaju", "past": false},
-    {"date_label": "Dec 23", "name": "Karu & Kajal", "past": false}
+    {"date_label": "Dec 10", "name": "Nelly birthday (MIC)"},
+    {"date_label": "Dec 12", "name": "Ashwanth"},
+    {"date_label": "Dec 15", "name": "Kaju"},
+    {"date_label": "Dec 17", "name": "Kaju's bar-niversary"},
+    {"date_label": "Dec 18", "name": "Kaju & Aj's anniversary"},
+    {"date_label": "Dec 23", "name": "Karu and Kajal's birthday"},
+    {"date_label": "Jan 11", "name": "Sona's dad birthday"},
+    {"date_label": "Jan 12", "name": "Ritu's birthday"},
+    {"date_label": "Jan 16", "name": "Walu's Twins* Birthdays"},
+    {"date_label": "Jan 17", "name": "Sweet thangg"},
+    {"date_label": "Jan 18", "name": "Fortunate"},
+    {"date_label": "Jan 19", "name": "Nikus birthday"}
   ]
 }
