@@ -1,9 +1,11 @@
 {
   "today": "2026-12-10",
   "events": [
+    {"date_label": "Dec 8", "title": "International law exam"},
     {"date_label": "Dec 27", "title": "Pay rent"}
   ],
   "birthdays": [
+    {"date_label": "Dec 8", "name": "Swati"},
     {"date_label": "Dec 10", "name": "Nelly birthday (MIC)"},
     {"date_label": "Dec 12", "name": "Ashwanth"},
     {"date_label": "Dec 15", "name": "Kaju"},
