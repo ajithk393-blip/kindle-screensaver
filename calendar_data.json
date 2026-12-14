@@ -1,20 +1,21 @@
 {
   "today": "2026-12-14",
   "events": [
-    {"date_label": "Dec 17", "title": "Kaju's bar-niversary"},
-    {"date_label": "Dec 18", "title": "Kaju & Aj's anniversary"},
     {"date_label": "Dec 27", "title": "Pay rent"},
-    {"date_label": "Jan 19", "title": "Nikus birthday"},
+    {"date_label": "Jan 15", "title": "Results Publications in the morning and you've been reminded me"},
     {"date_label": "Jan 27", "title": "Pay rent"}
   ],
   "birthdays": [
     {"date_label": "Dec 12", "name": "Ashwanth"},
     {"date_label": "Dec 15", "name": "Kaju"},
-    {"date_label": "Dec 23", "name": "Karu and Kajal"},
-    {"date_label": "Jan 11", "name": "Sona's dad"},
-    {"date_label": "Jan 12", "name": "Ritu"},
+    {"date_label": "Dec 17", "name": "Kaju's bar-niversary"},
+    {"date_label": "Dec 18", "name": "Kaju & Aj's anniversary"},
+    {"date_label": "Dec 23", "name": "Karu and Kajal's birthday"},
+    {"date_label": "Jan 11", "name": "Sona's dad birthday"},
+    {"date_label": "Jan 12", "name": "Ritu's birthday"},
     {"date_label": "Jan 16", "name": "Walu's Twins* Birthdays"},
     {"date_label": "Jan 17", "name": "Sweet thangg"},
-    {"date_label": "Jan 18", "name": "Fortunate"}
+    {"date_label": "Jan 18", "name": "Fortunate"},
+    {"date_label": "Jan 19", "name": "Nikus birthday"}
   ]
 }
