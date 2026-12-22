@@ -8,7 +8,7 @@
   "birthdays": [
     {"date_label": "Dec 23", "name": "Karu and Kajal's birthday"},
     {"date_label": "Jan 11", "name": "Sona's dad birthday"},
-    {"date_label": "Jan 12", "name": "Ritu's birthday"},
+    {"date_label": "Jan 12", "name": "Ritu\u2019s birthday"},
     {"date_label": "Jan 16", "name": "Walu's Twins* Birthdays"},
     {"date_label": "Jan 17", "name": "Sweet thangg"},
     {"date_label": "Jan 18", "name": "Fortunate"},
